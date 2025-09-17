@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "preserve",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@repo/ui": ["packages/ui/src/index.ts"],
+      "@repo/schemas": ["packages/schemas/src/index.ts"],
+      "@repo/utils": ["packages/utils/src/index.ts"],
+      "@repo/db": ["packages/db/src/index.ts"],
+      "@repo/ai": ["packages/ai/src/index.ts"]
+    }
+  }
+}
